@@ -52,8 +52,8 @@ Repo GitHub `decoolboy-source/LIANGCHIselect`, GitHub Pages từ nhánh `main`, 
 App chạy tại `/LIANGCHIselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `LIANGCHIselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `LIANGCHIselect:`.
+- Cache tên `LIANGCHIselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `LIANGCHIselect:`.
 - File xuất dữ liệu `LIANGCHIselect_YYYYMMDD.json` (`app: "LIANGCHIselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -73,5 +73,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm giải nhiệt ch�
 
 ### 2026-11-26.1 — bản đầu `LIANGCHIselect-v1`
 
-Tách từ ECselect: chỉ dữ liệu Liang Chi; khoá lưu trữ, cache,
+Tách từ ECselect: chỉ dữ liệu Liang Chi; khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `LIANGCHIselect`.
